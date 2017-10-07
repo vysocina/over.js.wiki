@@ -1,4 +1,8 @@
 
+# !!! Alert !!!
+* this library is still not done, if you want to use it, please check in every day for updates, thanks!
+
+
 # How this works?
 * this library affects default prototypes of Element, this prototype is changing default look of cursor by hiding it and replacing with any other you want...
 * here is some example usage:
