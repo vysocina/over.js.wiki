@@ -127,3 +127,10 @@ document.querySelector('.test').over({
 ```
 
 (default value is `timeoutWhileMoving: 400`)
+
+***
+
+# TODO?
+* i am doing my best to create this library as customizable as i can... if you have any ideas how to improve my work, **please contact me and throw in some ideas**, your credits will be on this page!
+* if you want to thank me, use little star icon on top of this page, **THANKS!**
+* also, if you have any idea how to make my code work better, use pull requests
