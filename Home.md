@@ -60,3 +60,30 @@ document.querySelector('.test').over({
     }
 })
 ```
+
+***
+
+# Ignoring
+### ignore
+* `array` list of elements which will not be affected by changing cursor
+
+```
+document.querySelector('.test').over({
+    ignore: [
+        document.querySelector('.child1'),
+        document.querySelector('.child2')
+    ]
+})
+```
+
+### onIgnored
+* `function` call any function while hovering ignored child
+
+```
+document.querySelector('.test').over({
+    ignore: [document.querySelector('.child')],
+    onIgnored: function(self, target, event) {
+        .....
+    }
+})
+```
