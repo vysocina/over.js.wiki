@@ -1,4 +1,15 @@
 
+# How this works?
+* this library affects default prototypes of Element, this prototype is changing default look of cursor by hiding it and replacing with any other you want...
+* here is some example usage:
+
+```
+document.querySelector('.your_class').over();
+```
+
+* this example will load default library setup
+* you can change everything in this setup... you can find out how to cahnge it by scrolling down
+
 # Content
 * `string` setup html content of cursor
 
