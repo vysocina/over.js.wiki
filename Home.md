@@ -102,3 +102,28 @@ document.querySelector('.test').over({
     }
 })
 ```
+
+# Changing look
+### whileMoving
+* `array` list of classes you want to append into main wrapper while mouse is moving
+
+```
+document.querySelector('.test').over({
+    whileMoving: ['another-class']
+})
+```
+
+(default value is `whileMoving: ['overjs__cursor-moving']`)
+
+### timeoutWhileMoving
+* `integer` timeout to remove classes added while moving in milliseconds
+* example: i want to have .3s transition on my added class, so if class is removed too early, animation will not look so good... by setting timeout attribute to 300, my animation will complete and then remove class
+
+```
+document.querySelector('.test').over({
+    whileMoving: ['another-class'],
+    timeoutWhileMoving: 300,
+})
+```
+
+(default value is `timeoutWhileMoving: 400`)
