@@ -8,7 +8,7 @@ document.querySelector('.your_class').over();
 ```
 
 * this example will load default library setup
-* you can change everything in this setup... you can find out how to cahnge it by scrolling down
+* you can change everything in this setup... find out how to cahnge it by scrolling down
 
 # Content
 * `string` setup html content of cursor
