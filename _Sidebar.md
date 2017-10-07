@@ -1,2 +1,2 @@
-[How this works?](#content)
+[How this works?](#how-this-works)  
 [Content](#content)
