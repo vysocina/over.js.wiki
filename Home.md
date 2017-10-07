@@ -23,7 +23,7 @@ document.querySelector('.test').over({
 })
 ```
 
-(default value is `<div class=\'circle-cursor\'></div>`)
+(default value is `content: '<div class=\'circle-cursor\'></div>'`)
 
 # Attributes
 * `string` id - id of wrapper that will be holding cursor
