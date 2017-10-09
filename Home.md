@@ -158,9 +158,14 @@ document.querySelector('.test').over({
 
 ```
 document.querySelector('.test').over({
-    rightClickPreventDefault: false
+    rightClickPreventDefault: false,
+    onRightClick: function(self, event) {
+        .....
+    }
 })
 ```
+
+(default value is `rightClickPreventDefault: true`)
 
 ***
 
