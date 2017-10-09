@@ -1,4 +1,4 @@
-### Documentation
+### Quick Menu
 [Content](#content)  
 
 [Attributes](#attributes)  
