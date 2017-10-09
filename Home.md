@@ -142,9 +142,28 @@ document.querySelector('.test').over({
 })
 ```
 
+### onContextMenu || onRightClick
+* `function` call custom function when right clicking on target element
+
+```
+document.querySelector('.test').over({
+    onRightClick: function(self, event) {
+        .....
+    }
+})
+```
+
+### contextMenuPreventDefault || rightClickPreventDefault
+* `boolean` addition to onContextMenu action, enabling or disabling default action on right click
+
+```
+document.querySelector('.test').over({
+    rightClickPreventDefault: false
+})
+```
+
 ***
 
 # TODO?
-* i am doing my best to create this library as customizable as i can... if you have any ideas how to improve my work, **please contact me and throw in some ideas**, your credits will be on this page!
-* if you want to thank me, use little star icon on top of this page, **THANKS!**
-* also, if you have any idea how to make my code work better, use pull requests
+* i am doing my best to create this library as customizable as i can... if you have any ideas how to improve my work, **please create pull requests**
+* you will be added to CONTRIBUTIONS.md file of this project, **thank you**!
